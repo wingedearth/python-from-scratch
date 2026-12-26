@@ -16,10 +16,12 @@ orders = [
     }
 ]
 
-sum = 0
+open_parts = [order["part"] for order in orders if order["status"] == "open"]
+total = 0
 
 for order in orders:
     if order["status"] == "open":
-        sum += order["qty"]
+        total += order["qty"]
 
-print(f"{sum}")
+print(f"{total}")
+print(f"{open_parts}")

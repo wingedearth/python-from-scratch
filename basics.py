@@ -6,7 +6,7 @@ status = "Standard"
 
 total_cost = quantity * unit_cost
 
-if is_rush == True:
+if is_rush:
     status = "Expedite"
 elif quantity >= 10:
     status = "Bulk"
